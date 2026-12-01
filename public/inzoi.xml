@@ -5,7 +5,7 @@
     <description>Últimas notícias do inZOI. Inclui patch notes, anúncios, novos itens e mais.</description>
     <link>https://playinzoi.com/pt-br/news</link>
     <language>pt-br</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:47:57 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:25:15 GMT</lastBuildDate>
     <generator>Game RSS Multi-Source Generator</generator>
     <image>
       <url>https://playinzoi.com/favicon.ico</url>
@@ -13,6 +13,15 @@
       <link>https://playinzoi.com</link>
     </image>
     <atom:link href="https://carolslima.github.io/game-rss/inzoi.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Aviso - Manutenção do Canvas</title>
+      <description>[Anúncio] Aviso - Manutenção do Canvas — 36 visualizações</description>
+      <link>https://playinzoi.com/pt-br/news/11454</link>
+      <guid isPermaLink="true">https://playinzoi.com/pt-br/news/11454</guid>
+      <pubDate>Tue, 01 Dec 2026 08:02:46 GMT</pubDate>
+      <category>Anúncio</category>
+      <enclosure url="https://wstatic-prod-boc.krafton.com/common/content/news/20261201/BhKW3m5Z.png" type="image/png"/>
+    </item>
     <item>
       <title>Novo DLC &quot;inZOI: Sob os Holofotes&quot;, lançamento em 2 de dezembro!</title>
       <description>[Anúncio] Novo DLC &quot;inZOI: Sob os Holofotes&quot;, lançamento em 2 de dezembro! — 196 visualizações</description>
