@@ -5,7 +5,7 @@
     <description>Últimas notícias do inZOI. Inclui patch notes, anúncios, novos itens e mais.</description>
     <link>https://playinzoi.com/pt-br/news</link>
     <language>pt-br</language>
-    <lastBuildDate>Wed, 02 Dec 2026 09:15:45 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:50:59 GMT</lastBuildDate>
     <generator>Game RSS Multi-Source Generator</generator>
     <image>
       <url>https://playinzoi.com/favicon.ico</url>
@@ -13,6 +13,24 @@
       <link>https://playinzoi.com</link>
     </image>
     <atom:link href="https://carolslima.github.io/game-rss/inzoi.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Conheça THE SQUAD feat. IVE no inZOI!</title>
+      <description>[Anúncio] Conheça THE SQUAD feat. IVE no inZOI! — 743 visualizações</description>
+      <link>https://playinzoi.com/pt-br/news/11478</link>
+      <guid isPermaLink="true">https://playinzoi.com/pt-br/news/11478</guid>
+      <pubDate>Wed, 02 Dec 2026 13:27:04 GMT</pubDate>
+      <category>Anúncio</category>
+      <enclosure url="https://wstatic-prod-boc.krafton.com/inZOI_Official-382d/20261202/EEDtkbQJ.png" type="image/png"/>
+    </item>
+    <item>
+      <title>Lançamento do DLC &quot;inZOI: Sob os Holofotes&quot;! </title>
+      <description>[Anúncio] Lançamento do DLC &quot;inZOI: Sob os Holofotes&quot;! — 1637 visualizações</description>
+      <link>https://playinzoi.com/pt-br/news/11477</link>
+      <guid isPermaLink="true">https://playinzoi.com/pt-br/news/11477</guid>
+      <pubDate>Wed, 02 Dec 2026 12:03:48 GMT</pubDate>
+      <category>Anúncio</category>
+      <enclosure url="https://wstatic-prod-boc.krafton.com/common/content/news/20261202/xAOzZoLU.png" type="image/png"/>
+    </item>
     <item>
       <title>[v0.12.0] Notas do Patch</title>
       <description>[Patch Note] [v0.12.0] Notas do Patch — 419 visualizações</description>
