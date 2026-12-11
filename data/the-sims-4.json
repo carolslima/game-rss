@@ -1,5 +1,29 @@
 [
   {
+    "id": "675139873430045303",
+    "title": "The Sims™ 4 Unwrapped 2026",
+    "description": "Proposals! Deaths! WooHoos in questionable spots! It's been a wild year in The Sims™ 4 and we've got the stats to prove it. Check out Unwrapped 2026 HERE and for a look back at all the chaos.",
+    "category": "news",
+    "categoryLabel": "News",
+    "pubDate": "Thu, 10 Dec 2026 19:01:14 +0000",
+    "thumbnail": "https://clan.fastly.steamstatic.com/images/38096876/fed590ef6b92da9a1a38f0f5c797a6b7c57c13fd.jpg",
+    "link": "https://store.steampowered.com/news/app/1222670/view/675139873430045303",
+    "guid": "https://store.steampowered.com/news/app/1222670/view/675139873430045303",
+    "addedAt": "2026-12-11T02:59:34.626Z"
+  },
+  {
+    "id": "675139873430045281",
+    "title": "Simmer Feedback Reports Fixes",
+    "description": "Update 12/‌10/‌2026 PC: 1.130.84.1020 / Mac: 1.130.84.1220 Sul Sul, Simmers! Before the holiday break, we wanted to get a small but significant update out to our PC and Mac Simmers to address some issues that emerged with our most recent update. There is no console update with this release as the issues targeted here do not impact consoles. The Sims Team Bug FixesAfter the recent update, we noticed an increase in crashes affecting Mac players. We've identified and resolved a few issues where ...",
+    "category": "feedback",
+    "categoryLabel": "Feedback",
+    "pubDate": "Thu, 10 Dec 2026 18:03:42 +0000",
+    "thumbnail": null,
+    "link": "https://store.steampowered.com/news/app/1222670/view/675139873430045281",
+    "guid": "https://store.steampowered.com/news/app/1222670/view/675139873430045281",
+    "addedAt": "2026-12-11T02:59:34.626Z"
+  },
+  {
     "id": "695405438183670557",
     "title": "The Sims™ 4 Writer’s Room Kit & Walk-In Closet Kit Have Arrived",
     "description": "Bust that writer’s block with inspiring clutter and décor from The Sims™ 4 Writer’s Room Kit, available now. Pick a quiet room, set up your Sim’s desk, and fill the space with sticky notes, journals, bookshelves, and even a whiteboard. Make it airy or make it intense; either way, this is a space for locking in. Get it today! And.... Display your personal style in a space that’s just for you with The Sims™ 4 Walk-In Closet Kit, available now! Create a sense of organization with versatile, modu...",
@@ -2373,30 +2397,6 @@
     "thumbnail": "https://drop-assets.ea.com/images/3WNaT6Fzmn38qgW2n6ctqz/a4914489dfa2729f34945d85b9fbe2c8/TS4_OFFICIAL_SCREENS_01_002_16x9.png",
     "link": "https://www.ea.com/pt-br/games/the-sims/the-sims-4/news/the-sims-4-horse-ranch-guided-tour",
     "guid": "https://www.ea.com/pt-br/games/the-sims/the-sims-4/news/the-sims-4-horse-ranch-guided-tour",
-    "addedAt": "2026-07-21T22:02:11.729Z"
-  },
-  {
-    "id": "take-the-reins",
-    "title": "Tome as Rédeas",
-    "description": "Tome as rédeas nesta temporada, com uma expansão animal, dois kits irreverentes, um novo Behind The Sims e\r\nmuito mais.",
-    "category": "news",
-    "categoryLabel": "Notícia",
-    "pubDate": "2023-06-20T10:00:00.000-07:00",
-    "thumbnail": "https://drop-assets.ea.com/images/6Kvh6VOqwoKfYqZGkUoBKU/33ca83c1115b240cfeb01d00ef6d296b/Q2_Wallpapers_2560x1440_Sunrise.png?im=AspectCrop=(16,9),xPosition=0.5,yPosition=0.5",
-    "link": "https://www.ea.com/pt-br/games/the-sims/the-sims-4/news/take-the-reins",
-    "guid": "https://www.ea.com/pt-br/games/the-sims/the-sims-4/news/take-the-reins",
-    "addedAt": "2026-07-21T22:02:11.729Z"
-  },
-  {
-    "id": "update-06-13-2023",
-    "title": "Atualização: 13/06/2023",
-    "description": "Correções pequenas, mas importantes",
-    "category": "update",
-    "categoryLabel": "Atualização",
-    "pubDate": "2023-06-13T10:00:00.000-07:00",
-    "thumbnail": "https://drop-assets.ea.com/images/10oMvRnYXtSbwb4je77Jpe/85669f18b749c7ea017750ff7287aae4/BLUE_-_GENERAL_INFORMATION__1_.jpg?im=AspectCrop=(16,9),xPosition=0.4973958333333333,yPosition=0.5",
-    "link": "https://www.ea.com/pt-br/games/the-sims/the-sims-4/news/update-06-13-2023",
-    "guid": "https://www.ea.com/pt-br/games/the-sims/the-sims-4/news/update-06-13-2023",
     "addedAt": "2026-07-21T22:02:11.729Z"
   }
 ]
